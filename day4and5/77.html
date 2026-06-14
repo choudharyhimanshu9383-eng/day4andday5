@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toast Notifications</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            padding:20px;
+        }
+
+        #toast-container{
+            position:fixed;
+            top:20px;
+            right:20px;
+            width:300px;
+        }
+
+        .toast{
+            color:white;
+            padding:12px;
+            margin-bottom:10px;
+            border-radius:5px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .success{
+            background:green;
+        }
+
+        .error{
+            background:red;
+        }
+
+        .warning{
+            background:orange;
+        }
+
+        .close{
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <button onclick="toast.show('Saved!','success',3000)">
+        Success
+    </button>
+
+    <button onclick="toast.show('Failed!','error',3000)">
+        Error
+    </button>
+
+    <button onclick="toast.show('Warning!','warning',3000)">
+        Warning
+    </button>
+
+    <div id="toast-container"></div>
+
+    <script src="day5.js"></script>
+
+</body>
+</html>
+
+
+
+//77.
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            padding:20px;
+        }
+
+        .done{
+            text-decoration:line-through;
+            color:gray;
+        }
+
+        li{
+            margin:10px 0;
+        }
+
+        button{
+            margin-left:5px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h2>Todo App</h2>
+
+    <input
+        id="taskInput"
+        placeholder="Enter Task"
+    >
+
+    <button id="addBtn">
+        Add
+    </button>
+
+    <hr>
+
+    <button onclick="setFilter('all')">
+        All
+    </button>
+
+    <button onclick="setFilter('active')">
+        Active
+    </button>
+
+    <button onclick="setFilter('done')">
+        Done
+    </button>
+
+    <ul id="taskList"></ul>
+
+    <script src="day5.js"></script>
+
+</body>
+</html>

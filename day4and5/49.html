@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lazy Loading</title>
+
+<style>
+
+img{
+    width:400px;
+    height:250px;
+    display:block;
+    margin:50px auto;
+    filter:blur(5px);
+}
+
+.loaded{
+    filter:none;
+}
+
+</style>
+
+</head>
+<body>
+
+<img
+src="placeholder.jpg"
+data-src="image1.jpg"
+class="lazy"
+>
+
+<img
+src="placeholder.jpg"
+data-src="image2.jpg"
+class="lazy"
+>
+
+<img
+src="placeholder.jpg"
+data-src="image3.jpg"
+class="lazy"
+>
+
+<script src="day5.js"></script>
+
+</body>
+</html>

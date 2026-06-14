@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cloneNode Demo</title>
+
+    <style>
+        .box{
+            border:2px solid black;
+            padding:10px;
+            margin:10px;
+            width:250px;
+        }
+
+        button{
+            padding:8px 12px;
+            margin:5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>cloneNode Demo</h1>
+
+    <!-- Original Element -->
+    <div id="box" class="box">
+
+        <h2>Title</h2>
+
+        <p>Hello World</p>
+
+        <button id="originalBtn">
+            Original Button
+        </button>
+
+    </div>
+
+    <button id="deepCloneBtn">
+        Deep Clone
+    </button>
+
+    <button id="shallowCloneBtn">
+        Shallow Clone
+    </button>
+
+    <hr>
+
+    <h2>Cloned Elements</h2>
+
+    <div id="output"></div>
+
+    <script src="day5.js"></script>
+
+</body>
+</html>

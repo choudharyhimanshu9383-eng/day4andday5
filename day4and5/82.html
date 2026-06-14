@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            padding:20px;
+        }
+
+        .done{
+            text-decoration:line-through;
+            color:gray;
+        }
+
+        li{
+            margin:10px 0;
+        }
+
+        button{
+            margin-left:5px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h2>Todo App</h2>
+
+    <input
+        id="taskInput"
+        placeholder="Enter Task"
+    >
+
+    <button id="addBtn">
+        Add
+    </button>
+
+    <hr>
+
+    <button onclick="setFilter('all')">
+        All
+    </button>
+
+    <button onclick="setFilter('active')">
+        Active
+    </button>
+
+    <button onclick="setFilter('done')">
+        Done
+    </button>
+
+    <ul id="taskList"></ul>
+
+    <script src="day5.js"></script>
+
+</body>
+</html>

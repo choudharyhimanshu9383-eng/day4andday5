@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Counter Demo</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+
+        .box{
+            border:1px solid black;
+            padding:15px;
+            margin-bottom:20px;
+            width:300px;
+        }
+
+        button{
+            padding:8px 12px;
+            margin-top:10px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="box">
+
+        <h2>Session Storage Counter</h2>
+
+        <h3 id="sessionCount">0</h3>
+
+        <button id="sessionBtn">
+            Increment Session Counter
+        </button>
+
+    </div>
+
+    <div class="box">
+
+        <h2>Local Storage Counter</h2>
+
+        <h3 id="localCount">0</h3>
+
+        <button id="localBtn">
+            Increment Local Counter
+        </button>
+
+    </div>
+
+    <script src="41.js"></script>
+
+</body>
+</html>

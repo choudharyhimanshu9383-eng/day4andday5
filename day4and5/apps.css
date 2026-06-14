@@ -1,0 +1,22 @@
+body{
+font-family:Arial;
+padding:20px;
+}
+
+.note{
+border:1px solid #ccc;
+padding:10px;
+margin:10px 0;
+}
+
+.highlight{
+background:yellow;
+font-weight:bold;
+}
+
+.tag{
+background:#ddd;
+padding:3px 8px;
+margin-right:5px;
+border-radius:5px;
+}

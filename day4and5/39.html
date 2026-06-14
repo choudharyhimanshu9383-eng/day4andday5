@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+
+        .error{
+            color:red;
+            font-size:14px;
+        }
+
+        .success{
+            color:green;
+            font-weight:bold;
+        }
+
+        input{
+            padding:8px;
+            width:250px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form id="myForm">
+
+        <label>
+            Name
+        </label>
+
+        <br>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Name"
+        >
+
+        <br>
+
+        <span
+            id="nameError"
+            class="error"
+        ></span>
+
+        <br><br>
+
+        <label>
+            Email
+        </label>
+
+        <br>
+
+        <input
+            type="text"
+            id="email"
+            placeholder="Enter Email"
+        >
+
+        <br>
+
+        <span
+            id="emailError"
+            class="error"
+        ></span>
+
+        <br><br>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <br>
+
+    <div id="message"></div>
+
+    <script src="39.js"></script>
+
+</body>
+</html>
